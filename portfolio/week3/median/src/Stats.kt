@@ -1,4 +1,3 @@
-
 fun median(data: List<Double>): Double{
     require(data.isNotEmpty()){
         "Dataset must be not empty"
